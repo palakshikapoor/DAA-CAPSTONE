@@ -1,0 +1,13 @@
+parcel_id,destination,weight,priority,deadline,value
+P201,Sector 10,4,5,09:00,500
+P202,Sector 15,6,4,11:00,650
+P203,Cyber City,5,3,13:00,600
+P204,Sector 21,3,5,10:00,700
+P205,MG Road,7,2,15:00,450
+P206,Sector 10,2,4,12:00,300
+P207,Sector 15,8,1,18:00,850
+P208,Cyber City,3,5,10:30,275
+P209,Sector 21,5,3,14:00,550
+P210,MG Road,4,4,13:30,425
+P211,Sector 10,6,2,16:00,475
+P212,Sector 15,2,5,09:30,225
